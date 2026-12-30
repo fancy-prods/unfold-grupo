@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grupo de ofertas de livros da Unfold</title><meta name="description" content="Grupo de WhatsApp da Unfold só com livro em promoção.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=League+Spartan:wght@700&display=swap">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<header class="faixa topo"><div class="miolo"><img src="capas/_logo.png" alt="Unfold" width="718" height="244"></div></header>
+<main><section class="faixa capa-hero"><div class="miolo"><h1>Livro em promoção, direto no seu WhatsApp</h1>
+<p>Um grupo só de livros. A Unfold acha a oferta e manda o link da loja.</p><a class="bt " data-grupo href="https://chat.whatsapp.com/HD8lYjfGORc8d7Wte3Sdcx">Entrar no grupo de ofertas</a></div><div class="fila" aria-hidden="true"><a style="--r:-9deg;--y:26px"><img src="capas/mindset.jpg" alt=""></a><a style="--r:6deg;--y:4px"><img src="capas/cartas-de-um-diabo.jpg" alt=""></a><a style="--r:-3deg;--y:14px"><img src="capas/habitos-atomicos.jpg" alt=""></a><a style="--r:4deg;--y:0px"><img src="capas/a-metamorfose.jpg" alt=""></a><a style="--r:-6deg;--y:12px"><img src="capas/365-reflexoes-estoicas.jpg" alt=""></a><a style="--r:8deg;--y:6px"><img src="capas/como-fazer-amigos.jpg" alt=""></a><a style="--r:-5deg;--y:24px"><img src="capas/a-revolucao-dos-bichos.jpg" alt=""></a></div></section>
+<section class="faixa secao"><div class="miolo"><h2>É assim que o aviso chega</h2><div class="avisos"><img loading="lazy" src="avisos/real-20261229-2330.jpg" width="1080" height="1080" alt="Exemplo de aviso com capa, preço e preço na livraria"><img loading="lazy" src="avisos/20261230-1215.jpg" width="1080" height="1080" alt="Exemplo de aviso com capa, preço e preço na livraria"></div><p class="nota">Exemplos com a data do preço no rodapé. Hoje o preço pode ser outro.</p></div></section><section class="faixa secao convite"><div class="miolo"><div><h2>Só a Unfold escreve</h2><p>Você entra pelo link e sai quando quiser.</p><a class="bt sol" data-grupo href="https://chat.whatsapp.com/HD8lYjfGORc8d7Wte3Sdcx">Entrar no grupo de ofertas</a></div>
+<ul><li>Só livro em promoção</li><li>Sem conversa e sem corrente</li><li>Link direto para a loja</li></ul></div></section></main>
+<footer class="faixa rodape"><div class="miolo"><p>Os links do grupo são de afiliado: se você compra por eles, a Unfold pode receber uma comissão, e o preço para você não muda.</p>
+<p>Preço e estoque mudam sem aviso. Vale o que aparecer na loja na hora da compra. A Unfold não tem vínculo com o WhatsApp nem com a Meta.</p>
+<p><a href="privacidade.html">Privacidade</a> · <a href="https://www.instagram.com/unfold.livros/">Instagram @unfold.livros</a></p></div></footer><div id="aviso" class="aviso" role="dialog" aria-label="Medição de anúncios" hidden><p>Podemos usar o pixel da Meta para medir e direcionar anúncios?
+<a href="privacidade.html">Como funciona</a></p><div><button id="nao" type="button">Recusar</button><button id="sim" type="button">Aceitar</button></div></div>
+<script>
+const PIXEL='1497034672571475',aviso=document.getElementById('aviso');let ligado=false;
+const guardar=v=>{try{localStorage.setItem('medicao',v)}catch{}},ler=()=>{try{return localStorage.getItem('medicao')}catch{return null}};
+function ligar(){if(ligado)return;ligado=true;
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq.disablePushState=true;fbq('set','autoConfig',false,PIXEL);fbq('init',PIXEL);fbq('track','PageView')}
+const resposta=ler();if(resposta==='sim')ligar();else if(resposta!=='nao')aviso.hidden=false;
+document.getElementById('sim').onclick=()=>{guardar('sim');aviso.hidden=true;ligar()};
+document.getElementById('nao').onclick=()=>{guardar('nao');aviso.hidden=true};
+for(const a of document.querySelectorAll('[data-grupo]'))a.addEventListener('click',ev=>{if(!ligado||a.dataset.foi)return;
+ev.preventDefault();a.dataset.foi=1;fbq('track','Lead');setTimeout(()=>{location.href=a.href;delete a.dataset.foi},350)});
+</script></body></html>
